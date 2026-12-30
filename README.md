@@ -215,7 +215,7 @@ Netflix Project/
 ### Step 1: Clone the repository
 
 ```bash
-git clone <my-github-repository-url>
+git clone git clone https://github.com/Suraj-M1000/Netflix Project.git
 cd "Netflix Project"
 ```
 
